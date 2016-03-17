@@ -1,6 +1,7 @@
 Augmented-Reality
 
 difficulty
+
 1. http://www.cnet.com/news/the-problem-with-augmented-reality-tablets-and-targets/
 
 2. http://computer.howstuffworks.com/augmented-reality4.htm
